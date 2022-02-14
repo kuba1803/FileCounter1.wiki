@@ -12,5 +12,7 @@ Create the application that will analyze and show statistics of specified direct
 
 parameters:
 -t x: set number of thread used, default is 1
+
 -p x: set path  to directory on which will work: default is path from place in which program is started
+
 -b:  benchmark its possible set path on which benchmark will run by add parameters -p but parameters -t will be ignored
