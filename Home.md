@@ -11,6 +11,7 @@ Create the application that will analyze and show statistics of specified direct
     As a bonus, you could also count words and letters and provide performance benchmarks (e.g., measure the impact of using the different number of threads).
 
 parameters:
+
 -t x: set number of thread used, default is 1
 
 -p x: set path  to directory on which will work: default is path from place in which program is started
